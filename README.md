@@ -1,7 +1,5 @@
 # Yandex Music Paywall Deleter
 
-## Русская версия README
-
 ---
 
 ## Что это?
